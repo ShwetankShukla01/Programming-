@@ -222,6 +222,7 @@ solving programing question related to interview and DSA
 | [3886-sum-of-sortable-integers](https://github.com/ShwetankShukla01/Programming-/tree/master/3886-sum-of-sortable-integers) |
 | [3903-smallest-stable-index-i](https://github.com/ShwetankShukla01/Programming-/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/ShwetankShukla01/Programming-/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ShwetankShukla01/Programming-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
@@ -633,6 +634,7 @@ solving programing question related to interview and DSA
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/ShwetankShukla01/Programming-/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/ShwetankShukla01/Programming-/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/ShwetankShukla01/Programming-/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ShwetankShukla01/Programming-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Nim Game
 |  |
 | ------- |
